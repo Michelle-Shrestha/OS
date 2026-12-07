@@ -7,13 +7,7 @@ segment .data
     error_msg1      db  "Error: Number of times should be greather than 50!!! ", 0
     error_msg2      db  "Error: Number of times should be less than 100!!! ", 0
     
-
-    msg6            db  "Enter a range to sum: ",0 
-    msg7            db  "Please Enter a Valid Number!!!",0 
-    msg8            db  "The sum till ",0
-    msg9            db  "is", 0
-
-    welcome_count   dd  1
+    welcome_count   dd  1 ; for printing the counting number
 
 segment .bss
     name           resb    50  ; allocates 50 bytes for name (chars)
